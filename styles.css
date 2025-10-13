@@ -2,6 +2,9 @@ body {
     margin:0
     font-family: Arial, sans-serif;
     padding: 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
 }
 
 .controls {
@@ -33,4 +36,5 @@ label {
     text-align: center;
     flex: 0 0 50px; /* prevents shrinking too much */
 }
+
 
