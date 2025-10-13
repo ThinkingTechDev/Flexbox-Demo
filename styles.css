@@ -4,6 +4,7 @@ body {
     display:flex;
     flex-direction:column;
     justify-content:center;
+    align-items:center;
 }
 
 .controls {
@@ -35,6 +36,7 @@ label {
     text-align: center;
     flex: 0 0 50px; /* prevents shrinking too much */
 }
+
 
 
 
